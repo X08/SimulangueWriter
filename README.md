@@ -1,4 +1,4 @@
-# Simulangue
+# Simulangue Writer
 
 A desktop writing app for people who think in more than one language. Each paragraph is a
 row; each language is a column. Write in any cell: the other columns are filled in by a
